@@ -1,0 +1,13 @@
+! Cisco IOS - example 802.1Q trunk template
+! Replace interface/VLAN list after validating the topology.
+interface TenGigabitEthernet1/1/1
+ description LAB-TRUNK-TO-DISTRIBUTION
+ switchport
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40,99
+ no shutdown
+!
+! Verification
+show interfaces trunk
+show interfaces TenGigabitEthernet1/1/1 switchport
+show vlan brief
